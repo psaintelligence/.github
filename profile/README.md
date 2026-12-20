@@ -9,11 +9,9 @@
 
 <p align="center">
   <a href="https://www.psaintelligence.com/"><img alt="Website" src="https://img.shields.io/badge/Website-psaintelligence.com-10172a?style=flat-square&logo=googlechrome&logoColor=ff5400"></a>
-  <a href="https://reports.psaintelligence.com/"><img alt="Reports" src="https://img.shields.io/badge/Reports-Portal-10172a?style=flat-square&logo=readthedocs&logoColor=ff5400"></a>
   <a href="https://github.com/orgs/psaintelligence/packages"><img alt="Packages" src="https://img.shields.io/badge/Packages-GHCR-10172a?style=flat-square&logo=github&logoColor=ff5400"></a>
   <a href="https://hub.docker.com/u/psaintelligence"><img alt="Docker Hub" src="https://img.shields.io/badge/Docker%20Hub-psaintelligence-10172a?style=flat-square&logo=docker&logoColor=ff5400"></a>
   <a href="https://github.com/psaintelligence/.github/blob/main/SECURITY.md"><img alt="Security Policy" src="https://img.shields.io/badge/Security-Policy-ff5400?style=flat-square&logo=shield&logoColor=ffffff"></a>
-  <a href="https://www.psaintelligence.com/contact"><img alt="Contact" src="https://img.shields.io/badge/Contact-Get%20in%20Touch-10172a?style=flat-square&logo=maildotru&logoColor=ff5400"></a>
 </p>
 
 ## About PSA Intelligence
@@ -63,15 +61,6 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 
 ---
 
-## Engineering & Supply-Chain Standards
-
-- **Reproducible, digest-pinned builds** — Base images and GitHub Actions are pinned by immutable SHA digests and 40-character commit SHAs.
-- **Vulnerability scanning & SBOMs** — Container releases run Trivy scanning (`JSON`/`SARIF`) and emit CycloneDX SBOMs as part of automated publishing.
-- **Signed artifacts & provenance** — Published images include BuildKit provenance attestations, GitHub Artifact Attestations, and Sigstore Cosign keyless signatures.
-- **Explicit, decoupled releases** — Semantic version tags (`vX.Y.Z+YYYYMMDDa`) publish traceable, human-readable container tags without opaque cron rebuilds.
-
----
-
 <p align="center">
   <sub>
     <a href="https://github.com/psaintelligence/.github/blob/main/SECURITY.md">Security Policy</a>
@@ -81,7 +70,5 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
     <a href="https://github.com/psaintelligence/.github/blob/main/SUPPORT.md">Support</a>
     &nbsp;&middot;&nbsp;
     <a href="https://www.psaintelligence.com/">psaintelligence.com</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://www.psaintelligence.com/contact">Contact</a>
   </sub>
 </p>
