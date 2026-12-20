@@ -36,7 +36,8 @@ This organization hosts the open-source tools, hardened container images, and sh
 | **[impersonate-proxy](https://github.com/psaintelligence/impersonate-proxy)** | HTTP/HTTPS proxy that impersonates browser TLS/HTTP2 fingerprints using `curl_cffi`. | [Docs](https://psaintelligence.github.io/impersonate-proxy/) |
 | **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | [Docs](https://psaintelligence.github.io/hibp-downloader/) |
 | **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | [Docs](https://psaintelligence.github.io/env-alias/) |
-| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. |  |
+| **[hlid](https://github.com/psaintelligence/hlid)** | Human-readable, lexicographically sortable UUID-compatible identifier with optional HMAC-SHA256 signing. | [Docs](https://psaintelligence.github.io/hlid/) |
+| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | [Docs](https://psaintelligence.github.io/slash-slack/) |
 
 ## Container Images
 
@@ -57,5 +58,5 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 
 | Source | Description | Links |
 | :--- | :--- | :--- |
-| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and MkDocs documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
+| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and Zensical documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
 
