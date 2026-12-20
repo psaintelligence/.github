@@ -37,7 +37,7 @@ This organization hosts the open-source tools, hardened container images, and sh
 | **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | [Docs](https://psaintelligence.github.io/hibp-downloader/) |
 | **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | [Docs](https://psaintelligence.github.io/env-alias/) |
 | **[hlid](https://github.com/psaintelligence/hlid)** | Human-readable, lexicographically sortable UUID-compatible identifier with optional HMAC-SHA256 signing. | [Docs](https://psaintelligence.github.io/hlid/) |
-| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | [Docs](https://psaintelligence.github.io/slash-slack/) |
+| **[slash-slacker](https://github.com/psaintelligence/slash-slacker)** | Python/FastAPI framework for building Slack slash-command bots. | [Docs](https://psaintelligence.github.io/slash-slacker/) |
 
 ## Container Images
 
