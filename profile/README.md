@@ -32,11 +32,11 @@ This organization hosts the open-source tools, hardened container images, and sh
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[canary-scan](https://github.com/psaintelligence/canary-scan)** | Scan document dumps for canaries, trackers, web beacons, and per-recipient fingerprints without opening files in native viewers. | Python · CLI · Container | [Repo](https://github.com/psaintelligence/canary-scan) · [Docs](https://psaintelligence.github.io/canary-scan/) |
-| **[impersonate-proxy](https://github.com/psaintelligence/impersonate-proxy)** | HTTP/HTTPS proxy that impersonates browser TLS/HTTP2 fingerprints using `curl_cffi`. | Python · Proxy · Container | [Repo](https://github.com/psaintelligence/impersonate-proxy) · [Docs](https://psaintelligence.github.io/impersonate-proxy/) |
-| **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | Python · CLI | [Repo](https://github.com/psaintelligence/hibp-downloader) · [Docs](https://psaintelligence.github.io/hibp-downloader/) |
-| **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | Python · CLI | [Repo](https://github.com/psaintelligence/env-alias) · [Docs](https://psaintelligence.github.io/env-alias/) |
-| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | Python · FastAPI | [Repo](https://github.com/psaintelligence/slash-slack) |
+| **[canary-scan](https://github.com/psaintelligence/canary-scan)** | Scan document dumps for canaries, trackers, web beacons, and per-recipient fingerprints without opening files in native viewers. | Python · CLI · Container | [Docs](https://psaintelligence.github.io/canary-scan/) |
+| **[impersonate-proxy](https://github.com/psaintelligence/impersonate-proxy)** | HTTP/HTTPS proxy that impersonates browser TLS/HTTP2 fingerprints using `curl_cffi`. | Python · Proxy · Container | [Docs](https://psaintelligence.github.io/impersonate-proxy/) |
+| **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | Python · CLI | [Docs](https://psaintelligence.github.io/hibp-downloader/) |
+| **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | Python · CLI | [Docs](https://psaintelligence.github.io/env-alias/) |
+| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | Python · FastAPI |  |
 
 ## Container Images
 
@@ -57,5 +57,5 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 
 | Repository | Description | Links |
 | :--- | :--- | :--- |
-| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and MkDocs documentation builds. | [Repo](https://github.com/psaintelligence/github-workflows-public) · [Docs](https://psaintelligence.github.io/github-workflows-public/) |
+| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and MkDocs documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
 
