@@ -30,32 +30,32 @@ This organization hosts the open-source tools, hardened container images, and sh
 
 ## Tools
 
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[canary-scan](https://github.com/psaintelligence/canary-scan)** | Scan document dumps for canaries, trackers, web beacons, and per-recipient fingerprints without opening files in native viewers. | Python · CLI · Container | [Docs](https://psaintelligence.github.io/canary-scan/) |
-| **[impersonate-proxy](https://github.com/psaintelligence/impersonate-proxy)** | HTTP/HTTPS proxy that impersonates browser TLS/HTTP2 fingerprints using `curl_cffi`. | Python · Proxy · Container | [Docs](https://psaintelligence.github.io/impersonate-proxy/) |
-| **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | Python · CLI | [Docs](https://psaintelligence.github.io/hibp-downloader/) |
-| **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | Python · CLI | [Docs](https://psaintelligence.github.io/env-alias/) |
-| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | Python · FastAPI |  |
+| Source | Description | Links |
+| :--- | :--- | :--- |
+| **[canary-scan](https://github.com/psaintelligence/canary-scan)** | Scan document dumps for canaries, trackers, web beacons, and per-recipient fingerprints without opening files in native viewers. | [Docs](https://psaintelligence.github.io/canary-scan/) |
+| **[impersonate-proxy](https://github.com/psaintelligence/impersonate-proxy)** | HTTP/HTTPS proxy that impersonates browser TLS/HTTP2 fingerprints using `curl_cffi`. | [Docs](https://psaintelligence.github.io/impersonate-proxy/) |
+| **[hibp-downloader](https://github.com/psaintelligence/hibp-downloader)** | High-speed async CLI to download, validate, and query a local copy of Have I Been Pwned password hashes. | [Docs](https://psaintelligence.github.io/hibp-downloader/) |
+| **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | [Docs](https://psaintelligence.github.io/env-alias/) |
+| **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. |  |
 
 ## Container Images
 
-Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*`) with secondary mirrors on [Docker Hub](https://hub.docker.com/u/psaintelligence).
+Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*`) with secondary mirrors at [Docker Hub](https://hub.docker.com/u/psaintelligence).
 
-| Repository | Purpose | Image |
+| Source | Description | Links |
 | :--- | :--- | :--- |
-| **[docker-exiftool-web](https://github.com/psaintelligence/docker-exiftool-web)** | Client-side WebAssembly ExifTool metadata extractor served on unprivileged nginx. | `ghcr.io/psaintelligence/exiftool-web` |
-| **[docker-gephi-lite](https://github.com/psaintelligence/docker-gephi-lite)** | Gephi Lite network graph visualizer with runtime `BASE_PATH` support. | `ghcr.io/psaintelligence/gephi-lite` |
-| **[docker-sshamble](https://github.com/psaintelligence/docker-sshamble)** | Containerized `runZeroInc/sshamble` SSH security scanner with pre-fetched `badkeys` cache. | `ghcr.io/psaintelligence/sshamble` |
-| **[docker-sshjumphost](https://github.com/psaintelligence/docker-sshjumphost)** | OpenSSH bastion / jump host supporting SSH key and User-CA authentication. | `ghcr.io/psaintelligence/sshjumphost` |
-| **[docker-autossh](https://github.com/psaintelligence/docker-autossh)** | Minimal Debian AutoSSH container with `ENTRYPOINT_EXEC_*` hooks (`linux/amd64`, `linux/arm64`). | `ghcr.io/psaintelligence/autossh` |
-| **[docker-diagutilshost](https://github.com/psaintelligence/docker-diagutilshost)** | Network, database, and container diagnostic toolbox on Ubuntu. | `ghcr.io/psaintelligence/diagutilshost` |
-| **[docker-smtprelay-redsocks](https://github.com/psaintelligence/docker-smtprelay-redsocks)** | `grafana/smtprelay` wrapped with `redsocks` for transparent proxy SMTP relaying. | `ghcr.io/psaintelligence/smtprelay-redsocks` |
-| **[docker-superset-gristapi](https://github.com/psaintelligence/docker-superset-gristapi)** | Apache Superset extended with `shillelagh-gristapi` to query Grist documents as SQL tables. | `ghcr.io/psaintelligence/superset-gristapi` |
+| **[docker-exiftool-web](https://github.com/psaintelligence/docker-exiftool-web)** | Client-side WebAssembly ExifTool metadata extractor served on unprivileged nginx. | [Repo](https://github.com/psaintelligence/docker-exiftool-web/pkgs/container/exiftool-web) |
+| **[docker-gephi-lite](https://github.com/psaintelligence/docker-gephi-lite)** | Gephi Lite network graph visualizer with runtime `BASE_PATH` support. | [Repo](https://github.com/psaintelligence/docker-gephi-lite/pkgs/container/gephi-lite) |
+| **[docker-sshamble](https://github.com/psaintelligence/docker-sshamble)** | Containerized `runZeroInc/sshamble` SSH security scanner with pre-fetched `badkeys` cache. | [Repo](https://github.com/psaintelligence/docker-sshamble/pkgs/container/sshamble) |
+| **[docker-sshjumphost](https://github.com/psaintelligence/docker-sshjumphost)** | OpenSSH bastion / jump host supporting SSH key and User-CA authentication. | [Repo](https://github.com/psaintelligence/docker-sshjumphost/pkgs/container/sshjumphost) |
+| **[docker-autossh](https://github.com/psaintelligence/docker-autossh)** | Minimal Debian AutoSSH container with `ENTRYPOINT_EXEC_*` hooks (`linux/amd64`, `linux/arm64`). | [Repo](https://github.com/psaintelligence/docker-autossh/pkgs/container/autossh) |
+| **[docker-diagutilshost](https://github.com/psaintelligence/docker-diagutilshost)** | Network, database, and container diagnostic toolbox on Ubuntu. | [Repo](https://github.com/psaintelligence/docker-diagutilshost/pkgs/container/diagutilshost) |
+| **[docker-smtprelay-redsocks](https://github.com/psaintelligence/docker-smtprelay-redsocks)** | `grafana/smtprelay` wrapped with `redsocks` for transparent proxy SMTP relaying. | [Repo](https://github.com/psaintelligence/docker-smtprelay-redsocks/pkgs/container/smtprelay-redsocks) |
+| **[docker-superset-gristapi](https://github.com/psaintelligence/docker-superset-gristapi)** | Apache Superset extended with `shillelagh-gristapi` to query Grist documents as SQL tables. | [Repo](https://github.com/psaintelligence/docker-superset-gristapi/pkgs/container/superset-gristapi) |
 
 ## Shared
 
-| Repository | Description | Links |
+| Source | Description | Links |
 | :--- | :--- | :--- |
 | **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and MkDocs documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
 
