@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PSA Intelligence — OpenGraph Social Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1280px;
+    height: 640px;
+    overflow: hidden;
+    background: #10172a;
+    font-family: "Lato", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .canvas {
+    position: relative;
+    width: 1280px;
+    height: 640px;
+    background:
+      radial-gradient(circle at 86% 24%, rgba(255, 84, 0, 0.16) 0%, rgba(255, 84, 0, 0.05) 26%, transparent 56%),
+      radial-gradient(circle at 12% 86%, rgba(56, 189, 248, 0.06) 0%, transparent 45%),
+      linear-gradient(145deg, #10172a 0%, #0d1323 62%, #0a0f1d 100%);
+    padding: 72px 76px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  /* Top brand bar */
+  .canvas::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, #ff5400 0%, #ff7a33 50%, #ff5400 100%);
+    z-index: 4;
+  }
+  .grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(135deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.85) 100%);
+    -webkit-mask-image: linear-gradient(135deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0.85) 100%);
+    pointer-events: none;
+    z-index: 1;
+  }
+  .top-row {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .logo {
+    width: 148px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .badge {
+    font-family: "FiraCode Nerd Font", monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    color: #ff6b22;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255, 84, 0, 0.1);
+    border: 1px solid rgba(255, 84, 0, 0.32);
+  }
+  .main {
+    position: relative;
+    z-index: 3;
+    max-width: 980px;
+    margin: 24px 0;
+  }
+  .title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 58px;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: #f8fafc;
+    margin-bottom: 22px;
+    word-break: break-word;
+  }
+  .desc {
+    font-family: "Lato", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #cbd5e1;
+    max-width: 900px;
+    margin-bottom: 32px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 16px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    font-family: "FiraCode Nerd Font", monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: #e2e8f0;
+    text-transform: uppercase;
+  }
+  .tag::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #ff5400;
+  }
+  .footer {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 24px;
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    font-family: "FiraCode Nerd Font", monospace;
+    font-size: 17px;
+    color: #94a3b8;
+  }
+  .footer-right {
+    color: #cbd5e1;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="grid"></div>
+
+    <div class="top-row">
+      <div class="brand">
+        <img class="logo" src="../psa-intelligence-logo-256w.png" alt="PSA Intelligence">
+        <span class="badge" id="badge">OPEN SOURCE</span>
+      </div>
+    </div>
+
+    <div class="main">
+      <h1 class="title" id="title">repository-name</h1>
+      <p class="desc" id="desc">Concise one-line description of the tool, container image, or workflow.</p>
+      <div class="tags" id="tags">
+        <span class="tag">PYTHON</span>
+        <span class="tag">DOCKER</span>
+        <span class="tag">SECURITY</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span id="repo-url">github.com/psaintelligence</span>
+      <span class="footer-right">psaintelligence.com</span>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const title = params.get("title");
+      const desc = params.get("desc");
+      const tags = params.get("tags");
+      const badge = params.get("badge");
+      if (title) {
+        document.getElementById("title").textContent = title;
+        document.getElementById("repo-url").textContent = "github.com/psaintelligence/" + title;
+      }
+      if (desc) {
+        document.getElementById("desc").textContent = desc;
+      }
+      if (badge) {
+        document.getElementById("badge").textContent = badge;
+      }
+      if (tags !== null) {
+        const container = document.getElementById("tags");
+        container.innerHTML = "";
+        tags.split(",").map(function (t) { return t.trim(); }).filter(Boolean).forEach(function (t) {
+          const span = document.createElement("span");
+          span.className = "tag";
+          span.textContent = t;
+          container.appendChild(span);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
