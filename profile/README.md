@@ -2,7 +2,7 @@
   <a href="https://www.psaintelligence.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-dark.png">
-      <img alt="PSA Intelligence — What it means. What comes next. What to do." src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png" width="100%">
+      <img alt="PSA Intelligence — Asia-Pacific Risk Intelligence & Security Analyst Backoffice" src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png" width="100%">
     </picture>
   </a>
 </div>
@@ -18,9 +18,9 @@
 
 ## About PSA Intelligence
 
-**What it means. What comes next. What to do.**
+**Asia-Pacific Risk Intelligence & Security Analyst Backoffice**
 
-PSA Intelligence provides analyst-verified Asia-Pacific risk intelligence, security analyst backoffice capacity, governed risk technology, and in-country advisory — backed by 25+ years of APAC experience.
+Analyst-verified Asia-Pacific risk intelligence, security analyst capacity (**RiskBPO™**), risk technology (**GaugeRisk™**), and in-country advisory (**Risk Assist**) — backed by 25+ years of APAC experience.
 
 - **RiskBPO™** — APAC-based GSOC security analyst backoffice, tailored alerts, and regional publication streams ([reports.psaintelligence.com](https://reports.psaintelligence.com/)).
 - **GaugeRisk™** — Governed APAC risk intelligence platform combining continuous regional signal monitoring, deterministic risk modeling, native MCP for AI agents, and enterprise GSOC APIs.
