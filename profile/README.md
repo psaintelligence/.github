@@ -28,7 +28,7 @@ This organization hosts the open-source tools, hardened container images, and sh
 
 ---
 
-## Security & Intelligence Tools
+## Tools
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ This organization hosts the open-source tools, hardened container images, and sh
 | **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | Python · CLI | [Repo](https://github.com/psaintelligence/env-alias) · [Docs](https://psaintelligence.github.io/env-alias/) |
 | **[slash-slack](https://github.com/psaintelligence/slash-slack)** | Python/FastAPI framework for building Slack slash-command bots. | Python · FastAPI | [Repo](https://github.com/psaintelligence/slash-slack) |
 
-## Hardened Container Images
+## Container Images
 
 Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*`) with secondary mirrors on [Docker Hub](https://hub.docker.com/u/psaintelligence).
 
@@ -59,16 +59,3 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 | :--- | :--- | :--- |
 | **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and MkDocs documentation builds. | [Repo](https://github.com/psaintelligence/github-workflows-public) · [Docs](https://psaintelligence.github.io/github-workflows-public/) |
 
----
-
-<p align="center">
-  <sub>
-    <a href="https://github.com/psaintelligence/.github/blob/main/SECURITY.md">Security Policy</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://github.com/psaintelligence/.github/blob/main/CONTRIBUTING.md">Contributing</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://github.com/psaintelligence/.github/blob/main/SUPPORT.md">Support</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://www.psaintelligence.com/">psaintelligence.com</a>
-  </sub>
-</p>
