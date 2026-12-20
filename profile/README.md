@@ -53,7 +53,7 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 | **[docker-smtprelay-redsocks](https://github.com/psaintelligence/docker-smtprelay-redsocks)** | `grafana/smtprelay` wrapped with `redsocks` for transparent proxy SMTP relaying. | `ghcr.io/psaintelligence/smtprelay-redsocks` |
 | **[docker-superset-gristapi](https://github.com/psaintelligence/docker-superset-gristapi)** | Apache Superset extended with `shillelagh-gristapi` to query Grist documents as SQL tables. | `ghcr.io/psaintelligence/superset-gristapi` |
 
-## Shared Engineering Infrastructure
+## Shared
 
 | Repository | Description | Links |
 | :--- | :--- | :--- |
