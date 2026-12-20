@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://www.psaintelligence.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-dark.png?v=2">
-      <img alt="PSA Intelligence — Asia-Pacific Risk Intelligence & Security Analyst Backoffice" src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png?v=2" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-dark.png?v=3">
+      <img alt="PSA Intelligence — Risk Technologies, Risk Intelligence, Risk Management" src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png?v=3" width="100%">
     </picture>
   </a>
 </div>
@@ -18,7 +18,7 @@
 
 ## About PSA Intelligence
 
-**Asia-Pacific Risk Intelligence & Security Analyst Backoffice**
+**Risk Technologies, Risk Intelligence, Risk Management**
 
 Analyst-verified Asia-Pacific risk intelligence, security analyst capacity (**RiskBPO™**), risk technology (**GaugeRisk™**), and in-country advisory (**Risk Assist**) — backed by 25+ years of APAC experience.
 
