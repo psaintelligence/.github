@@ -1,8 +1,8 @@
 <div align="center">
   <a href="https://www.psaintelligence.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-dark.png">
-      <img alt="PSA Intelligence — Asia-Pacific Risk Intelligence & Security Analyst Backoffice" src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-dark.png?v=2">
+      <img alt="PSA Intelligence — Asia-Pacific Risk Intelligence & Security Analyst Backoffice" src="https://raw.githubusercontent.com/psaintelligence/.github/main/profile/assets/banner-light.png?v=2" width="100%">
     </picture>
   </a>
 </div>
