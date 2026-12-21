@@ -38,7 +38,7 @@ This organization hosts the open-source tools, hardened container images, and sh
 | **[env-alias](https://github.com/psaintelligence/env-alias)** | Lazy shell alias generator and ephemeral runner for loading secret-backed environment variables across common formats and vaults. | [Docs](https://psaintelligence.github.io/env-alias/) |
 | **[hlid](https://github.com/psaintelligence/hlid)** | Human-readable, lexicographically sortable UUID-compatible identifier with optional HMAC-SHA256 signing. | [Docs](https://psaintelligence.github.io/hlid/) |
 | **[slash-slacker](https://github.com/psaintelligence/slash-slacker)** | Python/FastAPI framework for building Slack slash-command bots. | [Docs](https://psaintelligence.github.io/slash-slacker/) |
-| **[whoami-startpage](https://github.com/psaintelligence/whoami-startpage)** | Stateless FastAPI session health-check web app reporting IP, geolocation, TLS fingerprint, and browser observables. | [Docs](https://psaintelligence.github.io/whoami-startpage/) |
+| **[whoami-startpage](https://github.com/psaintelligence/whoami-startpage)** | Session health-check web app reporting IP, geolocation, TLS fingerprint, and browser observables. | [Docs](https://psaintelligence.github.io/whoami-startpage/) |
 
 ## Container Images
 
@@ -59,5 +59,5 @@ Published primarily to **GitHub Container Registry** (`ghcr.io/psaintelligence/*
 
 | Source | Description | Links |
 | :--- | :--- | :--- |
-| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Docker Hub README sync, and Zensical documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
+| **[github-workflows-public](https://github.com/psaintelligence/github-workflows-public)** | Reusable, project-agnostic GitHub Actions workflows for container publishing, Python test/build/release, Python security scanning, Docker Hub README sync, and Zensical documentation builds. | [Docs](https://psaintelligence.github.io/github-workflows-public/) |
 
